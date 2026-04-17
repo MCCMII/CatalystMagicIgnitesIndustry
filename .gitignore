@@ -1,0 +1,41 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Launcher / export artifacts
+instances/
+downloads/
+exports/
+*.zip
+*.mrpack
+
+# Runtime files
+logs/
+crash-reports/
+saves/
+journeymap/
+local/
+usernamecache.json
+usercache.json
+banned-ips.json
+banned-players.json
+ops.json
+whitelist.json
+server.properties
+eula.txt
+
+# IDE / tooling
+.idea/
+.vscode/
+*.iml
+
+# Java / Gradle leftovers if tools are added later
+build/
+out/
+.gradle/
+
+# Keep release folders but ignore generated contents by default
+release/client/*
+release/server/*
+!release/client/.gitkeep
+!release/server/.gitkeep

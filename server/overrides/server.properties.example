@@ -1,0 +1,6 @@
+# Copy to server.properties for a real server instance.
+motd=Catalyst: Magic Ignites Industry
+difficulty=2
+spawn-protection=0
+max-tick-time=60000
+allow-flight=true
