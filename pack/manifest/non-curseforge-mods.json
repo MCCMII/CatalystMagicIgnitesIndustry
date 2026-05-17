@@ -1,0 +1,5 @@
+{
+  "policy": "Private/local distribution track. Keep non-CurseForge jars in pack/overrides/mods and document them here before exporting a private import zip.",
+  "publicExportRule": "Do not include these jars in CurseForge public uploads unless the mod is approved by CurseForge for non-CurseForge distribution.",
+  "mods": []
+}

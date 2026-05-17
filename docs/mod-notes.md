@@ -78,3 +78,9 @@ Track why each mod exists and what you plan to change.
 - Key scripts: None expected.
 - Balance concerns: None.
 - Compatibility concerns: Client-side only for now; do not put it in a dedicated server export unless server support is confirmed.
+
+## Non-CurseForge track
+
+- Put private or non-CurseForge jars in `pack/overrides/mods/`.
+- Document each jar in `pack/manifest/non-curseforge-mods.json` with name, version, filename, source URL, license, side, and redistribution notes.
+- Use the private export for local sharing and the public export before any CurseForge upload.

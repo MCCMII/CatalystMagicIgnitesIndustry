@@ -31,7 +31,7 @@
     {
       "name": "Botania",
       "aliases": [
-        "植物魔法"
+        "Botania"
       ],
       "version": "r1.10-364.4",
       "side": "both",
@@ -46,7 +46,6 @@
     {
       "name": "Botania: Garden of Glass",
       "aliases": [
-        "水晶花园",
         "Garden of Glass"
       ],
       "version": "GardenOfGlass.jar",
@@ -89,14 +88,14 @@
       "name": "Cleanroom Relauncher",
       "version": "0.5.0",
       "side": "client",
-      "required": false,
+      "required": true,
       "cleanroomOnly": true,
       "curseforge": {
         "projectId": 1214490,
         "fileId": 8073312,
         "slug": "cleanroom-relauncher"
       },
-      "reason": "Optional client-side bridge for Forge-compatible exports that relaunch into Cleanroom."
+      "reason": "Client-side bridge for Forge-compatible exports that relaunch into Cleanroom."
     }
   ]
 }

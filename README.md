@@ -19,6 +19,12 @@
 5. Keep server-specific changes in `server/overrides/`.
 6. Export distributable builds into `release/`.
 
+## Client export
+
+Use `dev/tools/export-client.ps1 -Mode private` for local/private imports. This includes non-CurseForge jars placed in `pack/overrides/mods/`.
+
+Use `dev/tools/export-client.ps1 -Mode public` before uploading to CurseForge. This keeps the CurseForge manifest and overrides, but removes `overrides/mods/` from the exported zip.
+
 ## Script organization
 
 For 1.12.2, keep scripts grouped by design intent rather than by mod name:

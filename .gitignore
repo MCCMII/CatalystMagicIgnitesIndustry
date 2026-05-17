@@ -24,6 +24,10 @@ whitelist.json
 server.properties
 eula.txt
 
+# Private/non-CurseForge jars for local exports
+pack/overrides/mods/*.jar
+pack/overrides/mods/*.jar.disabled
+
 # IDE / tooling
 .idea/
 .vscode/

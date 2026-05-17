@@ -1,0 +1,49 @@
+{
+  "minecraft": {
+    "version": "1.12.2",
+    "modLoaders": [
+      {
+        "id": "forge-14.23.5.2860",
+        "primary": true
+      }
+    ]
+  },
+  "manifestType": "minecraftModpack",
+  "manifestVersion": 1,
+  "name": "Catalyst: Magic Ignites Industry",
+  "version": "0.1.0",
+  "author": "surface",
+  "files": [
+    {
+      "projectID": 995393,
+      "fileID": 7736064,
+      "required": true
+    },
+    {
+      "projectID": 225643,
+      "fileID": 3330934,
+      "required": true
+    },
+    {
+      "projectID": 232502,
+      "fileID": 2391198,
+      "required": true
+    },
+    {
+      "projectID": 1005815,
+      "fileID": 7853971,
+      "required": true
+    },
+    {
+      "projectID": 1235372,
+      "fileID": 6842491,
+      "required": true
+    },
+    {
+      "projectID": 1214490,
+      "fileID": 8073312,
+      "required": true
+    }
+  ],
+  "overrides": "overrides"
+}
