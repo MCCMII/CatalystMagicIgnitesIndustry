@@ -22,3 +22,59 @@ Track why each mod exists and what you plan to change.
 - QoL
 - Performance
 - Decoration / flavor
+
+## Initial additions
+
+### Bubbles
+
+- Role in pack: Baubles-compatible library for trinket slots.
+- Keep / maybe cut / remove: Keep when targeting Cleanroom.
+- Key config files: TBD after first launch.
+- Key scripts: None expected.
+- Balance concerns: Extra bauble slots can affect combat and mobility pacing if later mods expose more slot types.
+- Compatibility concerns: Preferred Cleanroom replacement for Baubles; fall back to Baubles only if a specific mod breaks.
+
+### Botania
+
+- Role in pack: Core magic and automation spine.
+- Keep / maybe cut / remove: Keep.
+- Key config files: TBD after first launch.
+- Key scripts: `pack/overrides/scripts/earlygame.zs`, `pack/overrides/scripts/midgame.zs`.
+- Balance concerns: Passive mana, orechid access, runes, terrasteel, and corporea should be gated against industrial automation tiers.
+- Compatibility concerns: Requires a Baubles-compatible API. Use Bubbles for Cleanroom.
+
+### Botania: Garden of Glass
+
+- Role in pack: Skyblock world mode and renewable Botania resource path.
+- Keep / maybe cut / remove: Keep if the pack starts as skyblock; maybe cut if the pack becomes overworld-first.
+- Key config files: `server.properties` via `level-type=botania-skyblock`.
+- Key scripts: `pack/overrides/scripts/earlygame.zs`.
+- Balance concerns: Starting resource loops need review before adding ore or machine mods.
+- Compatibility concerns: Must be installed on both client and server with Botania.
+
+### Fugue
+
+- Role in pack: Cleanroom compatibility patch layer.
+- Keep / maybe cut / remove: Keep for Cleanroom builds.
+- Key config files: TBD after first launch.
+- Key scripts: None expected.
+- Balance concerns: None.
+- Compatibility concerns: Cleanroom-only support mod; normal Forge should ignore it.
+
+### Scalar Legacy
+
+- Role in pack: Scala 2.11 provider for Cleanroom and legacy Forge mods.
+- Keep / maybe cut / remove: Keep for Cleanroom builds.
+- Key config files: None expected.
+- Key scripts: None expected.
+- Balance concerns: None.
+- Compatibility concerns: Cleanroom-only support mod; normal Forge should ignore it.
+
+### Cleanroom Relauncher
+
+- Role in pack: Optional client-side bridge from Forge exports into Cleanroom.
+- Keep / maybe cut / remove: Keep only in client exports if using the relauncher route.
+- Key config files: `config/relauncher.cfg` or relauncher config generated on first launch.
+- Key scripts: None expected.
+- Balance concerns: None.
+- Compatibility concerns: Client-side only for now; do not put it in a dedicated server export unless server support is confirmed.

@@ -4,3 +4,5 @@ difficulty=2
 spawn-protection=0
 max-tick-time=60000
 allow-flight=true
+# Botania: Garden of Glass 1.12.2 skyblock world type. Set before first world generation.
+level-type=botania-skyblock

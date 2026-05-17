@@ -1,0 +1,102 @@
+{
+  "minecraftVersion": "1.12.2",
+  "loaderTargets": {
+    "forgeFallback": {
+      "version": "14.23.5.2860",
+      "notes": "Keep this as the vanilla Forge export target for launchers that cannot install Cleanroom directly."
+    },
+    "cleanroomRecommended": {
+      "version": "0.5.12-alpha",
+      "java": "Java 25",
+      "notes": "Use Fugue and Scalar Legacy with Cleanroom. Client packs can use Cleanroom Relauncher to stay Forge-export compatible."
+    }
+  },
+  "mods": [
+    {
+      "name": "Bubbles",
+      "aliases": [
+        "Baubles fork"
+      ],
+      "version": "2.4.10",
+      "side": "both",
+      "required": true,
+      "cleanroomPreference": true,
+      "curseforge": {
+        "projectId": 995393,
+        "fileId": 7736064,
+        "slug": "bubbles-a-baubles-fork"
+      },
+      "reason": "Maintained Baubles-compatible API for Botania trinket slots; preferred over Baubles for Cleanroom."
+    },
+    {
+      "name": "Botania",
+      "aliases": [
+        "植物魔法"
+      ],
+      "version": "r1.10-364.4",
+      "side": "both",
+      "required": true,
+      "curseforge": {
+        "projectId": 225643,
+        "fileId": 3330934,
+        "slug": "botania"
+      },
+      "reason": "Core natural-magic automation system and early magic-to-industry progression anchor."
+    },
+    {
+      "name": "Botania: Garden of Glass",
+      "aliases": [
+        "水晶花园",
+        "Garden of Glass"
+      ],
+      "version": "GardenOfGlass.jar",
+      "side": "both",
+      "required": true,
+      "curseforge": {
+        "projectId": 232502,
+        "fileId": 2391198,
+        "slug": "botania-garden-of-glass"
+      },
+      "reason": "Enables Botania's skyblock mode and renewable resource tweaks."
+    },
+    {
+      "name": "Fugue",
+      "version": "0.23.4",
+      "side": "both",
+      "required": true,
+      "cleanroomOnly": true,
+      "curseforge": {
+        "projectId": 1005815,
+        "fileId": 7853971,
+        "slug": "fugue"
+      },
+      "reason": "Cleanroom compatibility patch layer; ignored by normal Forge."
+    },
+    {
+      "name": "Scalar Legacy",
+      "version": "1.0.1",
+      "side": "both",
+      "required": true,
+      "cleanroomOnly": true,
+      "curseforge": {
+        "projectId": 1235372,
+        "fileId": 6842491,
+        "slug": "scalar-legacy"
+      },
+      "reason": "Cleanroom Scala 2.11 provider for legacy Forge mods; ignored by normal Forge."
+    },
+    {
+      "name": "Cleanroom Relauncher",
+      "version": "0.5.0",
+      "side": "client",
+      "required": false,
+      "cleanroomOnly": true,
+      "curseforge": {
+        "projectId": 1214490,
+        "fileId": 8073312,
+        "slug": "cleanroom-relauncher"
+      },
+      "reason": "Optional client-side bridge for Forge-compatible exports that relaunch into Cleanroom."
+    }
+  ]
+}
