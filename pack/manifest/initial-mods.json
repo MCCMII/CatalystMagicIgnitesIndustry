@@ -96,6 +96,112 @@
         "slug": "cleanroom-relauncher"
       },
       "reason": "Client-side bridge for Forge-compatible exports that relaunch into Cleanroom."
+    },
+    {
+      "name": "Had Enough Items",
+      "aliases": [
+        "HEI"
+      ],
+      "version": "1.12.2-4.30.3",
+      "side": "client",
+      "required": true,
+      "curseforge": {
+        "projectId": 557549,
+        "fileId": 7938914,
+        "slug": "had-enough-items"
+      },
+      "reason": "Cleanroom's JEI fork for recipe/category browsing and GT recipe visibility."
+    },
+    {
+      "name": "Better Questing Unofficial",
+      "aliases": [
+        "BQ",
+        "Better Questing"
+      ],
+      "version": "4.3.1",
+      "side": "both",
+      "required": true,
+      "curseforge": {
+        "projectId": 629629,
+        "fileId": 7859791,
+        "slug": "better-questing-unofficial"
+      },
+      "reason": "Cleanroom-maintained Better Questing continuation with the quest book item and Standard Expansion functionality included."
+    },
+    {
+      "name": "CodeChicken Lib",
+      "version": "1.12.2-3.2.3.358",
+      "side": "both",
+      "required": true,
+      "curseforge": {
+        "projectId": 242818,
+        "fileId": 2779848,
+        "slug": "codechicken-lib-1-8"
+      },
+      "reason": "Hard dependency declared by the local GregTech build."
+    },
+    {
+      "name": "MixinBooter",
+      "version": "10.7",
+      "side": "both",
+      "required": true,
+      "curseforge": {
+        "projectId": 419286,
+        "fileId": 7049694,
+        "slug": "mixin-booter"
+      },
+      "reason": "Mixin runtime for the local GregTech build."
+    },
+    {
+      "name": "ModularUI",
+      "version": "3.1.6",
+      "side": "both",
+      "required": true,
+      "curseforge": {
+        "projectId": 624243,
+        "fileId": 7929464,
+        "slug": "modularui"
+      },
+      "reason": "GUI library used by the local GregTech build."
+    },
+    {
+      "name": "CraftTweaker",
+      "version": "1.12-4.1.20.700",
+      "side": "both",
+      "required": true,
+      "curseforge": {
+        "projectId": 239197,
+        "fileId": 5486112,
+        "slug": "crafttweaker"
+      },
+      "reason": "Pack scripting layer and published dependency of the local GregTech build."
+    },
+    {
+      "name": "ConnectedTexturesMod",
+      "aliases": [
+        "CTM"
+      ],
+      "version": "MC1.12.2-1.0.2.31",
+      "side": "both",
+      "required": true,
+      "curseforge": {
+        "projectId": 267602,
+        "fileId": 2915363,
+        "slug": "ctm"
+      },
+      "reason": "Published dependency used by the local GregTech build."
+    },
+    {
+      "name": "GroovyScript",
+      "version": "1.2.0-hotfix1",
+      "side": "both",
+      "required": true,
+      "curseforge": {
+        "projectId": 687577,
+        "fileId": 5789690,
+        "slug": "groovyscript"
+      },
+      "reason": "Published dependency version matched to the local GregTech build."
     }
   ]
 }

@@ -1,5 +1,20 @@
 {
   "policy": "Private/local distribution track. Keep non-CurseForge jars in pack/overrides/mods and document them here before exporting a private import zip.",
   "publicExportRule": "Do not include these jars in CurseForge public uploads unless the mod is approved by CurseForge for non-CurseForge distribution.",
-  "mods": []
+  "mods": [
+    {
+      "name": "GregTech",
+      "modId": "gregtech",
+      "version": "1.12.2-1.9.0",
+      "filename": "gregtech-gtqt-1.12.2-1.9.0.jar",
+      "side": "both",
+      "source": "../GregTech/build/libs/gregtech-gtqt-1.12.2-1.9.0.jar",
+      "sourceProject": "../GregTech",
+      "sourceUrl": "https://github.com/GTQT/GregTech",
+      "license": "LGPL-3.0-or-later",
+      "sha256": "49E7941F030F7567E7998A72E3AA7820AE02B37B24AE8B403316C89EA7AAC781",
+      "lastSynced": "2026-05-18",
+      "redistribution": "Private/local export only unless this exact build is published or separately approved for redistribution."
+    }
+  ]
 }

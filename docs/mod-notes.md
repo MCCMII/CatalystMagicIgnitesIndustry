@@ -84,3 +84,30 @@ Track why each mod exists and what you plan to change.
 - Put private or non-CurseForge jars in `pack/overrides/mods/`.
 - Document each jar in `pack/manifest/non-curseforge-mods.json` with name, version, filename, source URL, license, side, and redistribution notes.
 - Use the private export for local sharing and the public export before any CurseForge upload.
+
+### Had Enough Items
+
+- Role in pack: Recipe/category browser and JEI-compatible interface for GT recipes.
+- Keep / maybe cut / remove: Keep.
+- Key config files: TBD after first launch.
+- Key scripts: None expected.
+- Balance concerns: Hidden recipe categories may need review once progression gates are written.
+- Compatibility concerns: Cleanroom JEI fork; do not add legacy JEI alongside it unless a test proves HEI cannot handle a mod.
+
+### Better Questing Unofficial
+
+- Role in pack: Quest book and progression guidance.
+- Keep / maybe cut / remove: Keep.
+- Key config files: Better Questing defaults after first in-game quest export.
+- Key scripts: Quest rewards may reference CraftTweaker-gated items.
+- Balance concerns: Quest rewards should teach GT/Botania loops without skipping early automation.
+- Compatibility concerns: Use the Cleanroom-maintained unofficial fork; it includes the old Standard Expansion functionality.
+
+### GregTech
+
+- Role in pack: Main industry spine.
+- Keep / maybe cut / remove: Keep.
+- Key config files: TBD after first launch.
+- Key scripts: `pack/overrides/scripts/machines/`, `pack/overrides/scripts/industry/`, `pack/overrides/scripts/ore-processing/`.
+- Balance concerns: Ore processing, steam/early power, circuit tiers, and Botania cross-gates need a dedicated pass.
+- Compatibility concerns: Private/local jar synced from `../GregTech/build/libs/gregtech-gtqt-1.12.2-1.9.0.jar`; public exports strip it unless separately approved.
