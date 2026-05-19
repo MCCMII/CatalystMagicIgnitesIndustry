@@ -9,4 +9,4 @@ Place helper scripts or local utilities here if the project grows enough to need
 
 ## Local mod sync
 
-- `sync-local-mods.ps1`: copies jars listed in `pack/manifest/local-mod-sources.json` into `pack/overrides/mods/`.
+- `sync-local-mods.ps1`: copies jars listed in `pack/manifest/local-mod-sources.json` into `pack/overrides/mods/`, currently GregTech, its local AE2/AE2FC jars, and CMIICore.

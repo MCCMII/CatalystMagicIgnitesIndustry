@@ -14,7 +14,7 @@
 
 1. Define progression and gating in `docs/`.
 2. Adjust mod behavior in `pack/overrides/config/`.
-3. Implement recipe and progression changes in `pack/overrides/scripts/`.
+3. Implement recipe and progression changes in `pack/overrides/groovy/`.
 4. Build pack identity in `pack/overrides/resources/`.
 5. Keep server-specific changes in `server/overrides/`.
 6. Export distributable builds into `release/`.
@@ -27,13 +27,14 @@ Use `dev/tools/export-client.ps1 -Mode public` before uploading to CurseForge. T
 
 ## Script organization
 
-For 1.12.2, keep scripts grouped by design intent rather than by mod name:
+For 1.12.2, use GroovyScript and keep scripts grouped by design intent rather than by mod name:
 
-- `machines/`: machine recipes and processing chains
-- `magic/`: magic progression and recipe edits
-- `industry/`: tech tree and automation edits
-- `ore-processing/`: ore, dust, ingot, and byproduct balancing
-- `cleanup/`: duplicate recipe removals and compatibility patches
+- `pack/overrides/groovy/preInit/`: early definitions
+- `pack/overrides/groovy/postInit/machines/`: machine recipes and processing chains
+- `pack/overrides/groovy/postInit/magic/`: magic progression and recipe edits
+- `pack/overrides/groovy/postInit/industry/`: tech tree and automation edits
+- `pack/overrides/groovy/postInit/ore_processing/`: ore, dust, ingot, and byproduct balancing
+- `pack/overrides/groovy/postInit/cleanup/`: duplicate recipe removals and compatibility patches
 
 ## Next good steps
 

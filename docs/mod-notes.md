@@ -39,7 +39,7 @@ Track why each mod exists and what you plan to change.
 - Role in pack: Core magic and automation spine.
 - Keep / maybe cut / remove: Keep.
 - Key config files: TBD after first launch.
-- Key scripts: `pack/overrides/scripts/earlygame.zs`, `pack/overrides/scripts/midgame.zs`.
+- Key scripts: `pack/overrides/groovy/postInit/earlygame.groovy`, `pack/overrides/groovy/postInit/midgame.groovy`.
 - Balance concerns: Passive mana, orechid access, runes, terrasteel, and corporea should be gated against industrial automation tiers.
 - Compatibility concerns: Requires a Baubles-compatible API. Use Bubbles for Cleanroom.
 
@@ -48,7 +48,7 @@ Track why each mod exists and what you plan to change.
 - Role in pack: Skyblock world mode and renewable Botania resource path.
 - Keep / maybe cut / remove: Keep if the pack starts as skyblock; maybe cut if the pack becomes overworld-first.
 - Key config files: `server.properties` via `level-type=botania-skyblock`.
-- Key scripts: `pack/overrides/scripts/earlygame.zs`.
+- Key scripts: `pack/overrides/groovy/postInit/earlygame.groovy`.
 - Balance concerns: Starting resource loops need review before adding ore or machine mods.
 - Compatibility concerns: Must be installed on both client and server with Botania.
 
@@ -99,7 +99,7 @@ Track why each mod exists and what you plan to change.
 - Role in pack: Quest book and progression guidance.
 - Keep / maybe cut / remove: Keep.
 - Key config files: Better Questing defaults after first in-game quest export.
-- Key scripts: Quest rewards may reference CraftTweaker-gated items.
+- Key scripts: Quest rewards may reference GroovyScript-gated items.
 - Balance concerns: Quest rewards should teach GT/Botania loops without skipping early automation.
 - Compatibility concerns: Use the Cleanroom-maintained unofficial fork; it includes the old Standard Expansion functionality.
 
@@ -108,6 +108,24 @@ Track why each mod exists and what you plan to change.
 - Role in pack: Main industry spine.
 - Keep / maybe cut / remove: Keep.
 - Key config files: TBD after first launch.
-- Key scripts: `pack/overrides/scripts/machines/`, `pack/overrides/scripts/industry/`, `pack/overrides/scripts/ore-processing/`.
+- Key scripts: `pack/overrides/groovy/postInit/machines/`, `pack/overrides/groovy/postInit/industry/`, `pack/overrides/groovy/postInit/ore_processing/`.
 - Balance concerns: Ore processing, steam/early power, circuit tiers, and Botania cross-gates need a dedicated pass.
 - Compatibility concerns: Private/local jar synced from `../GregTech/build/libs/gregtech-gtqt-1.12.2-1.9.0.jar`; public exports strip it unless separately approved.
+
+### GroovyScript
+
+- Role in pack: Sole pack scripting layer for recipe, material, and integration edits.
+- Keep / maybe cut / remove: Keep.
+- Key config files: `pack/overrides/groovy/runConfig.json`.
+- Key scripts: `pack/overrides/groovy/preInit/`, `pack/overrides/groovy/postInit/`.
+- Balance concerns: Central place for GT and Botania recipe gates; keep changes grouped by progression stage.
+- Compatibility concerns: Replaces CraftTweaker in this pack; do not add CraftTweaker unless a future mod makes it unavoidable.
+
+### CMIICore
+
+- Role in pack: Local core mod for custom CMII integration behavior.
+- Keep / maybe cut / remove: Keep.
+- Key config files: TBD after first launch.
+- Key scripts: Works alongside GroovyScript; no `.zs` scripts expected.
+- Balance concerns: Core behavior should stay narrow and documented so script-level balance remains easy to adjust.
+- Compatibility concerns: Private/local jar synced from `../CMIICore/build/libs/cmiicore-0.1.0.jar`; public exports strip it unless separately approved.

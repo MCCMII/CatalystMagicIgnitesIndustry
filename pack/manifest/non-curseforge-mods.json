@@ -15,6 +15,48 @@
       "sha256": "49E7941F030F7567E7998A72E3AA7820AE02B37B24AE8B403316C89EA7AAC781",
       "lastSynced": "2026-05-18",
       "redistribution": "Private/local export only unless this exact build is published or separately approved for redistribution."
+    },
+    {
+      "name": "Applied Energistics 2 GTQT",
+      "modId": "appliedenergistics2",
+      "version": "v1.0.5-gtqt",
+      "filename": "appliedenergistics2-v1.0.5-gtqt.jar",
+      "side": "both",
+      "source": "../GregTech/libs/appliedenergistics2-v1.0.5-gtqt.jar",
+      "sourceProject": "../GregTech",
+      "sourceUrl": "",
+      "license": "unknown",
+      "sha256": "ECAE5A92230D92B7BA439E5978F0F5A4A05EE1521AA929CC2ECAA2457F22A061",
+      "lastSynced": "2026-05-19",
+      "redistribution": "Private/local export only unless this exact build is published or separately approved for redistribution."
+    },
+    {
+      "name": "AE2 Fluid Crafting Unofficial",
+      "modId": "ae2fc",
+      "version": "2.7.10-unofficial",
+      "filename": "ae2fc-2.7.10-unofficial.jar",
+      "side": "both",
+      "source": "../GregTech/libs/ae2fc-2.7.10-unofficial.jar",
+      "sourceProject": "../GregTech",
+      "sourceUrl": "",
+      "license": "unknown",
+      "sha256": "3EE8F3DE4DEE9CD14589CDA9359E0A8C091C99AFA56189AC5CF67D8DEB3E9F23",
+      "lastSynced": "2026-05-19",
+      "redistribution": "Private/local export only unless this exact build is published or separately approved for redistribution."
+    },
+    {
+      "name": "CMIICore",
+      "modId": "cmiicore",
+      "version": "0.1.0",
+      "filename": "cmiicore-0.1.0.jar",
+      "side": "both",
+      "source": "../CMIICore/build/libs/cmiicore-0.1.0.jar",
+      "sourceProject": "../CMIICore",
+      "sourceUrl": "",
+      "license": "MIT",
+      "sha256": "AAF497B01DAFCCCA3315F246B86F9A53A010A95FA47033BC75CCE8FFE9F31311",
+      "lastSynced": "2026-05-19",
+      "redistribution": "Private/local export only unless this exact build is published or separately approved for redistribution."
     }
   ]
 }

@@ -4,6 +4,21 @@
       "name": "GregTech",
       "source": "../GregTech/build/libs/gregtech-gtqt-1.12.2-1.9.0.jar",
       "destination": "gregtech-gtqt-1.12.2-1.9.0.jar"
+    },
+    {
+      "name": "Applied Energistics 2 GTQT",
+      "source": "../GregTech/libs/appliedenergistics2-v1.0.5-gtqt.jar",
+      "destination": "appliedenergistics2-v1.0.5-gtqt.jar"
+    },
+    {
+      "name": "AE2 Fluid Crafting Unofficial",
+      "source": "../GregTech/libs/ae2fc-2.7.10-unofficial.jar",
+      "destination": "ae2fc-2.7.10-unofficial.jar"
+    },
+    {
+      "name": "CMIICore",
+      "source": "../CMIICore/build/libs/cmiicore-0.1.0.jar",
+      "destination": "cmiicore-0.1.0.jar"
     }
   ]
 }

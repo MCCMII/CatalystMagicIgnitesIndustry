@@ -165,18 +165,6 @@
       "reason": "GUI library used by the local GregTech build."
     },
     {
-      "name": "CraftTweaker",
-      "version": "1.12-4.1.20.700",
-      "side": "both",
-      "required": true,
-      "curseforge": {
-        "projectId": 239197,
-        "fileId": 5486112,
-        "slug": "crafttweaker"
-      },
-      "reason": "Pack scripting layer and published dependency of the local GregTech build."
-    },
-    {
       "name": "ConnectedTexturesMod",
       "aliases": [
         "CTM"

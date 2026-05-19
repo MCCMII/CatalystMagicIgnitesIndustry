@@ -1,0 +1,16 @@
+{
+  "classes": [],
+  "preInit": [
+    "preInit/*.groovy"
+  ],
+  "postInit": [
+    "postInit/cleanup/*.groovy",
+    "postInit/earlygame.groovy",
+    "postInit/magic/*.groovy",
+    "postInit/machines/*.groovy",
+    "postInit/industry/*.groovy",
+    "postInit/ore_processing/*.groovy",
+    "postInit/midgame.groovy",
+    "postInit/lategame.groovy"
+  ]
+}
