@@ -19,26 +19,34 @@ Better Questing 章节规划。每章对应一个 GT 电压阶段，魔导分期
 
 ## Chapter 2: 蒸汽时代 ULV
 
-- **主题**: 蒸汽机器 + Orechid→凝华石→GT 精炼
+- **主题**: 蒸汽机器 + Orechid→凝华石→AE2 磨具→GT 精炼
 - **入口**: Pure Daisy + Endoflame 稳定运转
 - **出口里程碑**: 蒸汽产线完备，凝华石加工链贯通
 - **核心引导**:
   - Orechid 产出 5 类**凝华石**（不再直接出原矿）：
-    - **基础金属凝华石** → GT 磨粉 → Fe/Cu/Sn/Pb 混合粉尘(概率分配)
-    - **贵金属凝华石** → GT 磨粉 → Au/Ag/Pt 混合粉尘
-    - **宝石凝华石** → GT 磨粉 → Diamond/Emerald/Lapis/Redstone 粉尘
-    - **能源凝华石** → GT 磨粉 → Coal/Lignite 粉尘
-    - **稀土凝华石** → GT 磨粉 → Bastnasite 等稀土粉尘
-  - 蒸汽发电机、蒸汽磨粉机
-  - **凝华石(大类)→GT 磨粉机→混合矿物粉尘(概率)→蒸汽洗矿→单质矿物粉末**
-  - 橡胶生产
-  - 青铜/基础材料（GT 蒸汽机器全套）
+    - **基础金属凝华石** → 2 种加工路线
+    - **贵金属凝华石** → 同上
+    - **宝石凝华石** → 同上
+    - **能源凝华石** → 同上
+    - **稀土凝华石** → 同上
+    - **要素凝华石** → 同上
+  - **前 GT 时代（手动加工）**：AE2 **石英磨具 (Quartz Grindstone)**
+    - 锤圆石→沙砾→燧石（用 CMIICore 锤子），做出石英磨具
+    - 凝华石→石英磨具→矿物粉尘(1:1 固定产出，低效但能启动)
+    - 粉尘→熔炉→锭/产物
+    - 各类型产出：基础金属→铁粉、贵金属→金粉、宝石→赛特斯石英粉、能源→煤炭、稀土→红石
+  - **蒸汽时代（GT 精炼）**：蒸汽发电机、蒸汽磨粉机
+    - **凝华石→GT 磨粉机→混合矿物粉尘(概率)→蒸汽洗矿→单质矿物粉末**
+    - 橡胶生产
+    - 青铜/基础材料（GT 蒸汽机器全套）
   - 第一台机器自动化（传送带/管道引入）
 - **Botania 融合**:
   - 更多魔力→Orechid 速度升级（魔力池升级）
   - 红石魔力发生器→红石自动化
 - **前驱体链**: 
-  - Stone + Mana → **BlockMineraliteOre** → mined → **ItemMineralite**(meta) → GT Macerator(蒸汽) → Crushed Mineralite → Steam Washer → 基础矿物粉末
+  - Stone + Mana → **BlockMineraliteOre** → mined → **ItemMineralite**(meta)
+  - **手动**: → AE2 Quartz Grindstone → 固定粉尘 → 熔炉 → 锭
+  - **蒸汽**: → GT Macerator → 概率混合粉尘 → Steam Washer → 纯化粉末
 - **奖励风格**: 机器外壳、基础齿轮、橡胶
 - **隐藏/可选**: 蒸汽性能对比页、Orechid 准确范围说明、凝华石 5 大类概率产出对照表
 
