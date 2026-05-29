@@ -17,7 +17,7 @@
     },
     {
       "name": "CMIICore",
-      "source": "../CMIICore/build/libs/cmiicore-0.1.0.jar",
+      "source": "lib/CMIICore/build/libs/cmiicore-0.1.0.jar",
       "destination": "cmiicore-0.1.0.jar"
     }
   ]

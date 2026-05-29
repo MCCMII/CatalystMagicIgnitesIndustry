@@ -1,0 +1,3 @@
+[submodule "lib/CMIICore"]
+	path = lib/CMIICore
+	url = https://github.com/MCCMII/CMIICore.git

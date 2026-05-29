@@ -1,39 +1,111 @@
 # Progression Plan
 
-Use this file to define the player journey from early game to late game.
+## Core philosophy
 
-## Core questions
+GT 的 15 个电压等级为主线，四魔导（Botania / Thaumcraft 4 / Blood Magic / Astral Sorcery）按阶段解锁并融合进 GT 科技树，互为资源上下游。AE2 在 HV 解锁，充当跨魔导自动化骨架。
 
-- What is the intended fantasy of the pack?
-- Which systems are mandatory, optional, or side content?
-- What unlocks each major phase?
-- Where do magic and industry intersect?
+## Phase I — 蒸汽 ULV
 
-## Phase outline
+| 项目 | 内容 |
+|------|------|
+| 可用魔导 | Botania（初始自带） |
+| 核心资源链 | 木→炭→Endoflame→魔力→Pure Daisy→石头→Orechid→Cu/Sn/Fe |
+| GT 里程碑 | 蒸汽锻压机、蒸汽磨粉机、橡胶 |
+| 魔导里程碑 | Endoflame（基础魔力）、Pure Daisy（石/木资源循环）、Orechid（第一波矿石） |
+| 融合点 | Botania 全产出供给蒸汽机器；蒸汽机器加工 Orechid 矿石 |
+| 出口条件 | 蒸汽系列机器运转稳定、Orechid 产出循环 |
 
-### Early game
+## Phase II — LV（低压）
 
-- Starting resources:
-- First automation goal:
-- First magic milestone:
-- Main friction to preserve:
+| 项目 | 内容 |
+|------|------|
+| 解锁魔导 | Thaumcraft 4 |
+| 核心矛盾 | 空岛短缺红石/荧石/Blaze → 由 TC 炼金转化填补 |
+| Botania 并行 | 符文塔、更多魔力 → Orechid 加速 |
+| GT 里程碑 | 第一台电力机器、LV 电路、LV 电动磨粉机/锻压机 |
+| 魔导里程碑 | TC 研究台/炼金炉、注魔台基础、要素蒸馏 |
+| 融合点 | TC 炼金产出红石/荧石/Blaze Rod → GT 电路；Botania 符文碗→符文→魔力池升级→更多魔力→Orechid 加速 |
+| 出口条件 | LV 机器组稳定运行、TC 注魔台建成 |
 
-### Mid game
+## Phase III — MV（中压）
 
-- Power tier target:
-- Material gate:
-- Cross-mod integration:
-- Travel or dimension gate:
+| 项目 | 内容 |
+|------|------|
+| 解锁魔导 | Blood Magic |
+| 核心新增 | 陨星仪式——Fe/Cu/Sn/Au 大规模增产 |
+| GT 里程碑 | MV 机器（合金冶炼、蒸馏）、基础化工线（硫酸/硝酸） |
+| Botania 并行 | 基础魔力自动化、符文塔全解锁 |
+| TC 并行 | 注魔基础、要素蒸馏罐 |
+| 魔导里程碑 | 基础祭坛、陨星仪式、LP 稳定网络 |
+| 融合点 | GT 副产品（石粉/矿渣）→ LP | 陨星仪式矿石→GT 加倍产线 | Botania 魔力→部分 LP 转换 |
+| 出口条件 | MV 主流水线建成、陨星仪式稳定运转 |
 
-### Late game
+## Phase IV — HV（高压）
 
-- Ultimate crafting goals:
-- Final automation expectations:
-- Endgame challenges:
+| 项目 | 内容 |
+|------|------|
+| 解锁魔导 | Astral Sorcery、AE2 |
+| AE2 角色 | 集成四魔导产物+GT 机器，正式自动化骨架 |
+| 核心新增 | 万象泉（非 GT 资源生成）、星辉祭坛 |
+| GT 里程碑 | 石油化工（蒸馏塔）、不锈钢、HV 机器 |
+| Botania 并行 | 泰拉钢、精灵门、基础自动化 |
+| TC 并行 | 注魔高级装备（提供 HV 机器部件等价物） |
+| BM 并行 | 高级路由/符文 |
+| 魔导里程碑 | 万象泉激活、AE2 成型、精灵门开启 |
+| 融合点 | 泰拉钢+注魔装备→HV 机器核心部件 | AE2 面板管理整个空岛 | 万象泉→稀有资源辅助 |
+| 出口条件 | AE2 覆盖主要产线、HV 机器全种类 |
 
-## Gating checklist
+## Phase V — EV（极压）
 
-- Recipe changes needed:
-- Quest dependencies needed:
-- Dimension locks needed:
-- Structure or boss locks needed:
+| 项目 | 内容 |
+|------|------|
+| 核心主题 | 四线融合深化、大规模自动化 |
+| GT 里程碑 | 钛、蒸馏/裂化系统、EV 机器、多倍矿物处理线 |
+| Botania 并行 | 魔力中继器、高级魔力池、精灵门产物全面应用 |
+| TC 并行 | 虚空金属、注魔全解锁 |
+| BM 并行 | 大师级仪式、 | 
+| AS 并行 | 高级星辉祭坛、星座全解锁 |
+| AE2 | 处理模式、自动合成 |
+| 融合点 | EV 高炉→泰拉钢更高效 | AE2 自动注魔 | 魔力→EV 机器能量集成 |
+| 出口条件 | EV 全机器、四线基本自动化 |
+
+## Phase VI — IV（Insane）
+
+| 项目 | 内容 |
+|------|------|
+| 核心主题 | 钨钢/铱、盖亚 I |
+| GT 里程碑 | 钨钢、IV 高炉、高级化工 |
+| Botania 魔导 | 盖亚守护者 I、精灵装备 |
+| TC 并行 | Terra 等注魔终局、虚空采矿 |
+| BM 并行 | 高阶仪式（晶体/元素等） |
+| 融合点 | 盖亚掉落→IV 机器部件等价物 | 虚空矿→稀有元素 | 
+| 出口条件 | IV 全机器、盖亚 I 通关 |
+
+## Phase VII — LuV
+
+| 项目 | 内容 |
+|------|------|
+| 核心主题 | 聚变预热、魔法科技完全融合 |
+| GT 里程碑 | LuV 机器、聚变反应堆（初代） |
+| Botania | 盖亚 II |
+| AE2 | 超大规模自动合成 |
+| 融合点 | 聚变燃料循环需要多魔导参与 | 盖亚 II 掉落→聚变核心部件 |
+| 出口条件 | 聚变稳定运行、LuV 全机器 |
+
+## Phase VIII — ZPM ~ UV
+
+| 项目 | 内容 |
+|------|------|
+| 核心主题 | 聚变升级、超导、终局材料 |
+| GT 里程碑 | ZPM/UV 机器、终极聚变、超导线材 |
+| Botania | 终局（泰拉粉碎者等） |
+| 四魔导 | 全线终局，每个魔导为 GT 终局产物提供合成组件 |
+| AE2 | 创造组件前驱（无尽/量子等） |
+| 出口条件 | UV 全机器、创造组件入门 |
+
+## Phase IX — UHV ~ MAX（后终局保留）
+
+| 项目 | 内容 |
+|------|------|
+| 说明 | 后终局保留空间，根据模组实际支持情况填充 |
+| 目标 | 全自动生产线、创造模式组件 |

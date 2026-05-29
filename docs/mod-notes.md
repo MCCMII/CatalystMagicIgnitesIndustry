@@ -128,4 +128,4 @@ Track why each mod exists and what you plan to change.
 - Key config files: TBD after first launch.
 - Key scripts: Works alongside GroovyScript; no `.zs` scripts expected.
 - Balance concerns: Core behavior should stay narrow and documented so script-level balance remains easy to adjust.
-- Compatibility concerns: Private/local jar synced from `../CMIICore/build/libs/cmiicore-0.1.0.jar`; public exports strip it unless separately approved.
+- Compatibility concerns: Private/local jar synced from `lib/CMIICore/build/libs/cmiicore-0.1.0.jar`; public exports strip it unless separately approved.
